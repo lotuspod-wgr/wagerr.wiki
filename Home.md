@@ -1,1 +1,1 @@
-Welcome to the wagerr wiki!
+Welcome to the wagerr wiki! (work-in-progress)
